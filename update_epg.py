@@ -3,8 +3,15 @@ keep 3 days back / 1 day forward, drop descriptions, write docs/epg.xml."""
 import gzip, os, re, sys, urllib.request, xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
 
-EPG_URL = os.environ["EPG_URL"]            # GitHub secret
-PLAYLIST_URL = os.environ["PLAYLIST_URL"]  # GitHub secret
+# Option A: set only ACCESS_KEY (links are built from it).
+# Option B: set EPG_URL and PLAYLIST_URL explicitly (they win over ACCESS_KEY).
+KEY = os.environ.get("ACCESS_KEY", "").strip()
+EPG_URL = os.environ.get("EPG_URL", "").strip() or (
+    f"http://bethoven.af-stream.com:8080/xml/{KEY}.gz" if KEY else "")
+PLAYLIST_URL = os.environ.get("PLAYLIST_URL", "").strip() or (
+    f"http://af-play.com/playlist/ss/{KEY}.m3u8" if KEY else "")
+if not EPG_URL or not PLAYLIST_URL:
+    sys.exit("set ACCESS_KEY, or both EPG_URL and PLAYLIST_URL")
 DAYS_BACK = int(os.environ.get("DAYS_BACK", "3"))
 DAYS_FWD = int(os.environ.get("DAYS_FWD", "1"))
 
