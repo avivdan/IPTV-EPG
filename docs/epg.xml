@@ -392,9 +392,6 @@
   <channel id="16-kanal-il-hd">
     <display-name>16 Channel HD</display-name>
   </channel>
-  <programme start="20261128011000 +0300" stop="20261128020000 +0300" channel="9-kanal-hd-il">
-    <title>בשר ודם - משפחה מוזרה</title>
-    </programme>
   <programme start="20261128020000 +0300" stop="20261128025000 +0300" channel="9-kanal-hd-il">
     <title>בשר ודם - קול הדם</title>
     </programme>
@@ -734,9 +731,6 @@
   <programme start="20261202004000 +0300" stop="20261202022500 +0300" channel="9-kanal-hd-il">
     <title>העיוורת</title>
     </programme>
-  <programme start="20261128010000 +0300" stop="20261128020000 +0300" channel="channel10-il-hd">
-    <title>נשוב לשדר במוצאי שבת</title>
-    </programme>
   <programme start="20261128020000 +0300" stop="20261128030000 +0300" channel="channel10-il-hd">
     <title>נשוב לשדר במוצאי שבת</title>
     </programme>
@@ -1042,9 +1036,6 @@
     </programme>
   <programme start="20261202003000 +0300" stop="20261202023000 +0300" channel="channel10-il-hd">
     <title>שוק חופשי</title>
-    </programme>
-  <programme start="20261128014000 +0300" stop="20261128020800 +0300" channel="11-kanal-il">
-    <title>מתי נתאהב? - 7. לנצח את האלגוריתם</title>
     </programme>
   <programme start="20261128020800 +0300" stop="20261128024400 +0300" channel="11-kanal-il">
     <title>סיפורים מהכורסה 4 - 3. התבגרות</title>
@@ -1666,6 +1657,9 @@
     </programme>
   <programme start="20261202013500 +0300" stop="20261202020500 +0300" channel="12-kanal-il">
     <title>אברי ושרקי + אחד</title>
+    </programme>
+  <programme start="20261202020500 +0300" stop="20261202025500 +0300" channel="12-kanal-il">
+    <title>סודות הנדל''ן</title>
     </programme>
   <programme start="20261128010500 +0300" stop="20261128021500 +0300" channel="13-kanal-il">
     <title>הישרדות - הלם בהדחה!</title>
@@ -2312,6 +2306,9 @@
   <programme start="20261202014000 +0300" stop="20261202020000 +0300" channel="14-kanal-il">
     <title>סוכנת הכאוס</title>
     </programme>
+  <programme start="20261202020000 +0300" stop="20261202030000 +0300" channel="14-kanal-il">
+    <title>עסקים עכשיו</title>
+    </programme>
   <programme start="20261128013000 +0300" stop="20261128021500 +0300" channel="i24-il">
     <title>תוכנית הלילה עם דניאל רוט אבנרי</title>
     </programme>
@@ -2807,8 +2804,8 @@
   <programme start="20261202004100 +0300" stop="20261202021400 +0300" channel="yes-movies-action-hd-il">
     <title>ג'ון רמבו</title>
     </programme>
-  <programme start="20261128002600 +0300" stop="20261128015800 +0300" channel="yes-movies-comedy-il">
-    <title>ואז הגיעה פולי</title>
+  <programme start="20261202021400 +0300" stop="20261202035200 +0300" channel="yes-movies-action-hd-il">
+    <title>סוכנת במילכוד</title>
     </programme>
   <programme start="20261128015800 +0300" stop="20261128034200 +0300" channel="yes-movies-comedy-il">
     <title>זוכים חסרי מזל</title>
@@ -2990,8 +2987,8 @@
   <programme start="20261202001900 +0300" stop="20261202020900 +0300" channel="yes-movies-comedy-il">
     <title>סאטרדיי נייט</title>
     </programme>
-  <programme start="20261128003600 +0300" stop="20261128020800 +0300" channel="yes-movies-drama-il-hd">
-    <title>השמפניה של גברת קליקו</title>
+  <programme start="20261202020900 +0300" stop="20261202035900 +0300" channel="yes-movies-comedy-il">
+    <title>נורמנדי בעירום</title>
     </programme>
   <programme start="20261128020800 +0300" stop="20261128040900 +0300" channel="yes-movies-drama-il-hd">
     <title>גרוש שפטרנו</title>
@@ -3148,6 +3145,9 @@
     </programme>
   <programme start="20261202003500 +0300" stop="20261202015900 +0300" channel="yes-movies-drama-il-hd">
     <title>ריאליטי (סידני סוויני)</title>
+    </programme>
+  <programme start="20261202015900 +0300" stop="20261202040500 +0300" channel="yes-movies-drama-il-hd">
+    <title>המנט</title>
     </programme>
   <programme start="20261128012100 +0300" stop="20261128042100 +0300" channel="yes-movies-kids-hd-il">
     <title>השידורים יתחדשו בקרוב</title>
@@ -3650,8 +3650,8 @@
   <programme start="20261202013200 +0300" stop="20261202015900 +0300" channel="yes-action-hd-il">
     <title>נויורק 3 - פרק 26</title>
     </programme>
-  <programme start="20261128014500 +0300" stop="20261128021000 +0300" channel="yes-comedy-hd-il">
-    <title>קראפופוליס - פרק 18</title>
+  <programme start="20261202015900 +0300" stop="20261202022600 +0300" channel="yes-action-hd-il">
+    <title>נויורק 3 - פרק 27</title>
     </programme>
   <programme start="20261128021000 +0300" stop="20261128023500 +0300" channel="yes-comedy-hd-il">
     <title>גרימסברג 2 - פרק 9</title>
@@ -4229,8 +4229,8 @@
   <programme start="20261202014500 +0300" stop="20261202021000 +0300" channel="yes-comedy-hd-il">
     <title>קומיוניטי 2 - פרק 2</title>
     </programme>
-  <programme start="20261128011500 +0300" stop="20261128020200 +0300" channel="yes-drama-hd-il">
-    <title>הטבח 3 (The Chef) - פרק 4</title>
+  <programme start="20261202021000 +0300" stop="20261202023500 +0300" channel="yes-comedy-hd-il">
+    <title>קומיוניטי 2 - פרק 3</title>
     </programme>
   <programme start="20261128020200 +0300" stop="20261128025300 +0300" channel="yes-drama-hd-il">
     <title>משחר לטרף - פרק 1</title>
@@ -4582,6 +4582,9 @@
     </programme>
   <programme start="20261202014200 +0300" stop="20261202021300 +0300" channel="yes-drama-hd-il">
     <title>יס מן 2 - פרק 11</title>
+    </programme>
+  <programme start="20261202021300 +0300" stop="20261202025300 +0300" channel="yes-drama-hd-il">
+    <title>הטבח 3 (The Chef) - פרק 5</title>
     </programme>
   <programme start="20261128004800 +0300" stop="20261128032700 +0300" channel="yes-plus-cinema-il-hd">
     <title>אהבה משוגעת</title>
@@ -5086,6 +5089,9 @@
     </programme>
   <programme start="20261202002700 +0300" stop="20261202020300 +0300" channel="yes-plus-dark-il-hd">
     <title>טבעת החנק</title>
+    </programme>
+  <programme start="20261202020300 +0300" stop="20261202035500 +0300" channel="yes-plus-dark-il-hd">
+    <title>החשוד האחרון</title>
     </programme>
   <programme start="20261128002100 +0300" stop="20261128022700 +0300" channel="yes-plus-love-il-hd">
     <title>בדיוק כמוך</title>
@@ -5927,8 +5933,8 @@
   <programme start="20261202003500 +0300" stop="20261202020500 +0300" channel="hot-cinema4-il">
     <title>חיים פנטסטיים</title>
     </programme>
-  <programme start="20261127230000 +0300" stop="20261128015900 +0300" channel="hot-cinema5-il">
-    <title>צייד הצבאים - רוברט דה נירו - חדש בערוץ!</title>
+  <programme start="20261202020500 +0300" stop="20261202041200 +0300" channel="hot-cinema4-il">
+    <title>השורד</title>
     </programme>
   <programme start="20261128015900 +0300" stop="20261128033900 +0300" channel="hot-cinema5-il">
     <title>חופשיות על הבר - חדש בערוץ!</title>
@@ -6508,6 +6514,9 @@
     </programme>
   <programme start="20261202002500 +0300" stop="20261202015800 +0300" channel="hot-romantic-cinema-il-hd">
     <title>פתיתים של אהבה</title>
+    </programme>
+  <programme start="20261202015800 +0300" stop="20261202032600 +0300" channel="hot-romantic-cinema-il-hd">
+    <title>מבצע מפצח האגוזים</title>
     </programme>
   <programme start="20261128013927 +0300" stop="20261128030503 +0300" channel="freetv-movies-action-il-hd">
     <title>המודיע</title>
@@ -7115,9 +7124,6 @@
   <programme start="20261202000000 +0300" stop="20261202021508 +0300" channel="freetv-movies-drama-il-hd">
     <title>העיר האבודה Z</title>
     </programme>
-  <programme start="20261128000000 +0300" stop="20261128015541 +0300" channel="freetv-movies-romantic-il-hd">
-    <title>להמר על אהבה</title>
-    </programme>
   <programme start="20261128015541 +0300" stop="20261128033449 +0300" channel="freetv-movies-romantic-il-hd">
     <title>משחק השנאה</title>
     </programme>
@@ -7307,9 +7313,6 @@
   <programme start="20261202014053 +0300" stop="20261202030631 +0300" channel="freetv-movies-romantic-il-hd">
     <title>זמן משפחתי</title>
     </programme>
-  <programme start="20261128000456 +0300" stop="20261128015240 +0300" channel="freetv-movies-israeli-il-hd">
-    <title>שער הפרחים</title>
-    </programme>
   <programme start="20261128015240 +0300" stop="20261128033845 +0300" channel="freetv-movies-israeli-il-hd">
     <title>הברך</title>
     </programme>
@@ -7492,9 +7495,6 @@
     </programme>
   <programme start="20261202013902 +0300" stop="20261202030754 +0300" channel="freetv-movies-israeli-il-hd">
     <title>פנתר לבן</title>
-    </programme>
-  <programme start="20261128012024 +0300" stop="20261128015716 +0300" channel="freetv-series-comedy-il-hd">
-    <title>צומת מילר 2 - זיכרון בסלון</title>
     </programme>
   <programme start="20261128015716 +0300" stop="20261128023027 +0300" channel="freetv-series-comedy-il-hd">
     <title>צומת מילר 2 - המורה מהדאנג'ן</title>
@@ -8012,8 +8012,8 @@
   <programme start="20261202011902 +0300" stop="20261202015223 +0300" channel="freetv-series-comedy-il-hd">
     <title>צומת מילר 3 - בנק עממי</title>
     </programme>
-  <programme start="20261128012226 +0300" stop="20261128020621 +0300" channel="freetv-series-drama-il-hd">
-    <title>נוטוק 1 - הסוד הגדול של עלי</title>
+  <programme start="20261202015223 +0300" stop="20261202024908 +0300" channel="freetv-series-comedy-il-hd">
+    <title>ארץ נהדרת 20 - מתכוננים לבחירות</title>
     </programme>
   <programme start="20261128020621 +0300" stop="20261128024441 +0300" channel="freetv-series-drama-il-hd">
     <title>היורשת 1 - לא סובלת חפלות</title>
@@ -8447,9 +8447,6 @@
   <programme start="20261202012957 +0300" stop="20261202022138 +0300" channel="freetv-series-drama-il-hd">
     <title>חולי אהבה 1 - משהו מתחבר</title>
     </programme>
-  <programme start="20261128011759 +0300" stop="20261128020900 +0300" channel="freetv-series-global-il-hd">
-    <title>סיפורה של שפחה 3 - שקרנים</title>
-    </programme>
   <programme start="20261128020900 +0300" stop="20261128025512 +0300" channel="freetv-series-global-il-hd">
     <title>סיפורה של שפחה 3 - קורבן</title>
     </programme>
@@ -8828,6 +8825,9 @@
   <programme start="20261202012331 +0300" stop="20261202021049 +0300" channel="freetv-series-global-il-hd">
     <title>קונדור 1 - חוסר האמון פורח</title>
     </programme>
+  <programme start="20261202021049 +0300" stop="20261202025918 +0300" channel="freetv-series-global-il-hd">
+    <title>כנופיית הווסטיז 1 - הסטארשיפ</title>
+    </programme>
   <programme start="20261128014200 +0300" stop="20261128022400 +0300" channel="global-action-channel-il-hd">
     <title>למען בני - פרק 25</title>
     </programme>
@@ -9182,8 +9182,8 @@
   <programme start="20261202010400 +0300" stop="20261202015900 +0300" channel="global-action-channel-il-hd">
     <title>המשפחה 3 - פרק 261</title>
     </programme>
-  <programme start="20261128012900 +0300" stop="20261128021300 +0300" channel="global-action-channel2-il-hd">
-    <title>ראמו - פרק 61</title>
+  <programme start="20261202015900 +0300" stop="20261202024500 +0300" channel="global-action-channel-il-hd">
+    <title>הבור 4 - פרק 344</title>
     </programme>
   <programme start="20261128021300 +0300" stop="20261128025800 +0300" channel="global-action-channel2-il-hd">
     <title>אסירה 2 - פרק 89</title>
@@ -10193,8 +10193,8 @@
   <programme start="20261202014200 +0300" stop="20261202020900 +0300" channel="humor-channel-il-hd">
     <title>שנות ה-80 - צו ראשון</title>
     </programme>
-  <programme start="20261128015000 +0300" stop="20261128021300 +0300" channel="classic-comedy-channel-il-hd">
-    <title>נשואים פלוס - עונה 8 - פרק 11</title>
+  <programme start="20261202020900 +0300" stop="20261202024700 +0300" channel="humor-channel-il-hd">
+    <title>רמזור 3 - ד''ר שדמה</title>
     </programme>
   <programme start="20261128021300 +0300" stop="20261128023600 +0300" channel="classic-comedy-channel-il-hd">
     <title>נשואים פלוס - עונה 8 - פרק 12</title>
@@ -10889,8 +10889,8 @@
   <programme start="20261202015000 +0300" stop="20261202021300 +0300" channel="classic-comedy-channel-il-hd">
     <title>נשואים פלוס - עונה 8 - פרק 19</title>
     </programme>
-  <programme start="20261128014800 +0300" stop="20261128021100 +0300" channel="hot-comedy-central-il-hd">
-    <title>חברים 2 - מותו של ד''ר רמורה - פרק 42</title>
+  <programme start="20261202021300 +0300" stop="20261202023600 +0300" channel="classic-comedy-channel-il-hd">
+    <title>נשואים פלוס - עונה 8 - פרק 20</title>
     </programme>
   <programme start="20261128021100 +0300" stop="20261128023300 +0300" channel="hot-comedy-central-il-hd">
     <title>חברים 2 - פרק 43</title>
@@ -11681,8 +11681,8 @@
   <programme start="20261202013500 +0300" stop="20261202015700 +0300" channel="hot-comedy-central-il-hd">
     <title>חברים 3 - פרק 9</title>
     </programme>
-  <programme start="20261128010200 +0300" stop="20261128015400 +0300" channel="hot-hbo-il">
-    <title>דו קרב - פרק 8</title>
+  <programme start="20261202015700 +0300" stop="20261202021600 +0300" channel="hot-comedy-central-il-hd">
+    <title>המפץ הגדול 11 - פרק 16</title>
     </programme>
   <programme start="20261128015400 +0300" stop="20261128024100 +0300" channel="hot-hbo-il">
     <title>האמת 2 - פרק 6</title>
@@ -12409,6 +12409,9 @@
     </programme>
   <programme start="20261202011000 +0300" stop="20261202015300 +0300" channel="hot-zone-hd-il">
     <title>NCIS עונה 23 - פרק 3</title>
+    </programme>
+  <programme start="20261202015300 +0300" stop="20261202023500 +0300" channel="hot-zone-hd-il">
+    <title>שיקגו Fire, עונה 13 - פרק 10</title>
     </programme>
   <programme start="20261128015100 +0300" stop="20261128023300 +0300" channel="hot3-hd-il">
     <title>האוס 3 - 20. החינוך עפ''י האוס</title>
@@ -13148,9 +13151,6 @@
   <programme start="20261202011900 +0300" stop="20261202022700 +0300" channel="hot-8-il-hd">
     <title>איראן מבפנים מלחמה ומהפכה</title>
     </programme>
-  <programme start="20261128011200 +0300" stop="20261128015900 +0300" channel="entertainment-il">
-    <title>משחק החיים - פרק 89</title>
-    </programme>
   <programme start="20261128015900 +0300" stop="20261128024400 +0300" channel="entertainment-il">
     <title>משחק החיים - פרק 90</title>
     </programme>
@@ -13862,8 +13862,8 @@
   <programme start="20261202012700 +0300" stop="20261202021300 +0300" channel="yes-israel-il">
     <title>פאודה 3 - פרק 7</title>
     </programme>
-  <programme start="20261128014600 +0300" stop="20261128021000 +0300" channel="channel24-il-hd">
-    <title>קומדי סטור</title>
+  <programme start="20261202021300 +0300" stop="20261202035500 +0300" channel="yes-israel-il">
+    <title>תמונות יפואיות</title>
     </programme>
   <programme start="20261128021000 +0300" stop="20261128024000 +0300" channel="channel24-il-hd">
     <title>פותחים ת'יחסים - עם אסי ועדי בוזגלו</title>
@@ -14327,8 +14327,8 @@
   <programme start="20261202012000 +0300" stop="20261202020700 +0300" channel="channel24-il-hd">
     <title>משחק החיים - פרק 18</title>
     </programme>
-  <programme start="20261128011800 +0300" stop="20261128015500 +0300" channel="viva-premium-il-hd">
-    <title>ברית דם 2 - פרק 7</title>
+  <programme start="20261202020700 +0300" stop="20261202023200 +0300" channel="channel24-il-hd">
+    <title>קרוב רחוק - פרק 63</title>
     </programme>
   <programme start="20261128015500 +0300" stop="20261128023200 +0300" channel="viva-premium-il-hd">
     <title>ברית דם 2 - פרק 8</title>
@@ -14719,9 +14719,6 @@
     </programme>
   <programme start="20261202014500 +0300" stop="20261202023300 +0300" channel="viva-premium-il-hd">
     <title>הצוואה - פרק 92</title>
-    </programme>
-  <programme start="20261128011100 +0300" stop="20261128015600 +0300" channel="viva-plus-il">
-    <title>הג'נטלמן - פרק 10</title>
     </programme>
   <programme start="20261128015600 +0300" stop="20261128024100 +0300" channel="viva-plus-il">
     <title>הקש על דלתי - פרק 154</title>
@@ -15833,9 +15830,6 @@
   <programme start="20261202013400 +0300" stop="20261202021900 +0300" channel="viva-vintage-il">
     <title>אם חורגת - פרק 25</title>
     </programme>
-  <programme start="20261128011500 +0300" stop="20261128020000 +0300" channel="turkish-dramas-plus-il">
-    <title>חדש! חיים מזויפים - פרק 11</title>
-    </programme>
   <programme start="20261128020000 +0300" stop="20261128024600 +0300" channel="turkish-dramas-plus-il">
     <title>חדש! חיים מזויפים - פרק 12</title>
     </programme>
@@ -16220,8 +16214,8 @@
   <programme start="20261202011700 +0300" stop="20261202020100 +0300" channel="turkish-dramas-plus-il">
     <title>ורדים וחטאים - פרק 65</title>
     </programme>
-  <programme start="20261128012800 +0300" stop="20261128021100 +0300" channel="turkish-dramas2-il-hd">
-    <title>שלוש אחיות - עונה 2 - פרק 187</title>
+  <programme start="20261202020100 +0300" stop="20261202024400 +0300" channel="turkish-dramas-plus-il">
+    <title>חדש! חיים מזויפים - פרק 15</title>
     </programme>
   <programme start="20261128021100 +0300" stop="20261128025500 +0300" channel="turkish-dramas2-il-hd">
     <title>שלוש אחיות - עונה 2 - פרק 188</title>
@@ -16967,8 +16961,8 @@
   <programme start="20261202011400 +0300" stop="20261202015700 +0300" channel="turkish-dramas3-il-hd">
     <title>אהבה סוערת - פרק 88</title>
     </programme>
-  <programme start="20261128011000 +0300" stop="20261128015300 +0300" channel="yamtihoni-il">
-    <title>הכלה ממקסיקו (אהבה נצחית) - פרק 45</title>
+  <programme start="20261202015700 +0300" stop="20261202024000 +0300" channel="turkish-dramas3-il-hd">
+    <title>מסתורין - פרק 14</title>
     </programme>
   <programme start="20261128015300 +0300" stop="20261128024000 +0300" channel="yamtihoni-il">
     <title>הכלה ממקסיקו (אהבה נצחית) - פרק 46</title>
@@ -18641,6 +18635,9 @@
   <programme start="20261202014600 +0300" stop="20261202020900 +0300" channel="indian-series-il-hd">
     <title>לקשמי - פרק 768</title>
     </programme>
+  <programme start="20261202020900 +0300" stop="20261202025300 +0300" channel="indian-series-il-hd">
+    <title>היורשת - פרק 38</title>
+    </programme>
   <programme start="20261128003100 +0300" stop="20261128032400 +0300" channel="indian-series2-il-hd">
     <title>אהובי</title>
     </programme>
@@ -19213,6 +19210,9 @@
     </programme>
   <programme start="20261202014300 +0300" stop="20261202020400 +0300" channel="indian-series2-il-hd">
     <title>אהבה יפה - פרק 99</title>
+    </programme>
+  <programme start="20261202020400 +0300" stop="20261202022500 +0300" channel="indian-series2-il-hd">
+    <title>אהבה יפה - פרק 100</title>
     </programme>
   <programme start="20261128014000 +0300" stop="20261128033000 +0300" channel="sport1-hd-il">
     <title>נוטינגהאם - צ'לסי</title>
@@ -19988,6 +19988,9 @@
   <programme start="20261202010000 +0300" stop="20261202020000 +0300" channel="sport3-hd-il">
     <title>סרייה נוסטרה</title>
     </programme>
+  <programme start="20261202020000 +0300" stop="20261202035500 +0300" channel="sport3-hd-il">
+    <title>קובנטרי - איפסוויץ'</title>
+    </programme>
   <programme start="20261128010000 +0300" stop="20261128025000 +0300" channel="sport4-hd-il">
     <title>מ. פ''ת - ה. ת''א</title>
     </programme>
@@ -20212,6 +20215,9 @@
     </programme>
   <programme start="20261202001500 +0300" stop="20261202020500 +0300" channel="sport4-hd-il">
     <title>ה. ק''ש - מ. ת''א</title>
+    </programme>
+  <programme start="20261202020500 +0300" stop="20261202035500 +0300" channel="sport4-hd-il">
+    <title>ב. מינכן - הרטה ברלין</title>
     </programme>
   <programme start="20261128004500 +0300" stop="20261128021500 +0300" channel="sport5-hd-il">
     <title>הולנד - ישראל</title>
@@ -20470,9 +20476,6 @@
     </programme>
   <programme start="20261202014000 +0300" stop="20261202023000 +0300" channel="sport5-hd-il">
     <title>חדשות הספורט</title>
-    </programme>
-  <programme start="20261128005000 +0300" stop="20261128015500 +0300" channel="yes-sport5-plus-il-hd">
-    <title>יש מצב בשישי</title>
     </programme>
   <programme start="20261128015500 +0300" stop="20261128023000 +0300" channel="yes-sport5-plus-il-hd">
     <title>והרי התחזית</title>
@@ -20945,6 +20948,9 @@
   <programme start="20261202003500 +0300" stop="20261202020000 +0300" channel="sport5-plus-live-hd-il">
     <title>ישראל - לטביה</title>
     </programme>
+  <programme start="20261202020000 +0300" stop="20261202042500 +0300" channel="sport5-plus-live-hd-il">
+    <title>פורמולה 1</title>
+    </programme>
   <programme start="20261127230500 +0300" stop="20261128024000 +0300" channel="sport5-stars-il-hd">
     <title>דאלאס - פילדלפיה</title>
     </programme>
@@ -21404,6 +21410,9 @@
   <programme start="20261202004000 +0300" stop="20261202020000 +0300" channel="sport5-gold-il">
     <title>אחים בגלות</title>
     </programme>
+  <programme start="20261202020000 +0300" stop="20261202033000 +0300" channel="sport5-gold-il">
+    <title>סיאטל - מינסוטה, 97/8, מ. 5</title>
+    </programme>
   <programme start="20261128000000 +0300" stop="20261128030500 +0300" channel="sport5-max-il-hd">
     <title>ישיר! אנהיים - לוס אנג'לס</title>
     </programme>
@@ -21577,6 +21586,9 @@
     </programme>
   <programme start="20261202012500 +0300" stop="20261202021000 +0300" channel="sport5-max-il-hd">
     <title>ה. ראשל''צ - ע. מודיעין</title>
+    </programme>
+  <programme start="20261202021000 +0300" stop="20261202030000 +0300" channel="sport5-max-il-hd">
+    <title>ה. עפולה - בני יהודה</title>
     </programme>
   <programme start="20261128013000 +0300" stop="20261128032000 +0300" channel="sport6-il-hd">
     <title>ורדר ברמן - מנשנגלאדבך</title>
@@ -21785,8 +21797,8 @@
   <programme start="20261202010000 +0300" stop="20261202020000 +0300" channel="sport6-il-hd">
     <title>פיטר וקאספר שמייכל - אמנות השוערות</title>
     </programme>
-  <programme start="20261128013000 +0300" stop="20261128020000 +0300" channel="eurosport1-il-hd">
-    <title>לשוט על הקצה</title>
+  <programme start="20261202020000 +0300" stop="20261202035000 +0300" channel="sport6-il-hd">
+    <title>שטוטגרט - דינמו דרזדן משולב</title>
     </programme>
   <programme start="20261128020000 +0300" stop="20261128033000 +0300" channel="eurosport1-il-hd">
     <title>סקי (קרוס קאנטרי)</title>
@@ -21986,9 +21998,6 @@
   <programme start="20261202013000 +0300" stop="20261202033000 +0300" channel="eurosport1-il-hd">
     <title>קפיצות סקי</title>
     </programme>
-  <programme start="20261128010500 +0300" stop="20261128020000 +0300" channel="eurosport2-il-hd">
-    <title>סקי (סגנון חופשי)</title>
-    </programme>
   <programme start="20261128020000 +0300" stop="20261128024500 +0300" channel="eurosport2-il-hd">
     <title>ביאתלון</title>
     </programme>
@@ -22171,6 +22180,9 @@
     </programme>
   <programme start="20261202010000 +0300" stop="20261202020000 +0300" channel="eurosport2-il-hd">
     <title>סקי אלפיני</title>
+    </programme>
+  <programme start="20261202020000 +0300" stop="20261202040000 +0300" channel="eurosport2-il-hd">
+    <title>לה מאן 24 שעות</title>
     </programme>
   <programme start="20261128010000 +0300" stop="20261128030000 +0300" channel="one-hd-il">
     <title>כדורסל מכללות 2026/27</title>
@@ -22445,9 +22457,6 @@
   <programme start="20261202001500 +0300" stop="20261202021500 +0300" channel="one-hd-il">
     <title>ד. אה קורוניה - ברצלונה</title>
     </programme>
-  <programme start="20261128012000 +0300" stop="20261128021200 +0300" channel="one2-hd-il">
-    <title>פורמולה E</title>
-    </programme>
   <programme start="20261128021200 +0300" stop="20261128022300 +0300" channel="one2-hd-il">
     <title>תוצרת איטליה</title>
     </programme>
@@ -22696,9 +22705,6 @@
     </programme>
   <programme start="20261202005200 +0300" stop="20261202024000 +0300" channel="one2-hd-il">
     <title>קומו - יובנטוס</title>
-    </programme>
-  <programme start="20261128014700 +0300" stop="20261128021300 +0300" channel="ego-total-il">
-    <title>מאחורי הסדינים 3 - פרק 30</title>
     </programme>
   <programme start="20261128021300 +0300" stop="20261128023100 +0300" channel="ego-total-il">
     <title>מאחורי הסדינים 3 - פרק 34</title>
@@ -23114,8 +23120,8 @@
   <programme start="20261202014500 +0300" stop="20261202020800 +0300" channel="ego-total-il">
     <title>מאחורי הסדינים 3 - פרק 32</title>
     </programme>
-  <programme start="20261128010000 +0300" stop="20261128020000 +0300" channel="animal-planet-il-hd">
-    <title>הפכתי לטרף 3 - פרק 6</title>
+  <programme start="20261202020800 +0300" stop="20261202023500 +0300" channel="ego-total-il">
+    <title>מאחורי הסדינים 3 - פרק 37</title>
     </programme>
   <programme start="20261128020000 +0300" stop="20261128024500 +0300" channel="animal-planet-il-hd">
     <title>קוסטה ריקה הפראית</title>
@@ -23371,9 +23377,6 @@
     </programme>
   <programme start="20261201010000 +0300" stop="20261201020000 +0300" channel="animal-planet-il-hd">
     <title>לשרוד את גו אקזוטיק</title>
-    </programme>
-  <programme start="20261128010900 +0300" stop="20261128015300 +0300" channel="yes-natgeo-wild-il-hd">
-    <title>הפיליפינים הפראיים - 2. גן עדן פראי</title>
     </programme>
   <programme start="20261128015300 +0300" stop="20261128023800 +0300" channel="yes-natgeo-wild-il-hd">
     <title>מלחמות התנינים</title>
@@ -23767,6 +23770,9 @@
     </programme>
   <programme start="20261202011300 +0300" stop="20261202015900 +0300" channel="yes-natgeo-wild-il-hd">
     <title>האיים הגעשיים של אינדונזיה - 3. כנגד כל</title>
+    </programme>
+  <programme start="20261202015900 +0300" stop="20261202024300 +0300" channel="yes-natgeo-wild-il-hd">
+    <title>אפריקה, הבית הפראי של העולם - 4. מדבר</title>
     </programme>
   <programme start="20261128014800 +0300" stop="20261128023200 +0300" channel="yes-natgeo-il-hd">
     <title>בתוך שדה התעופה: אבדות ומציאות - 4. יהלו</title>
@@ -24605,9 +24611,6 @@
   <programme start="20261202015000 +0300" stop="20261202023500 +0300" channel="discovery-hd-il">
     <title>ציידי אופאל באאוטבק 8 - פרק 20</title>
     </programme>
-  <programme start="20261128011600 +0300" stop="20261128015800 +0300" channel="history-il">
-    <title>מותגי העל שבנו את אמריקה 3 - פרק 3</title>
-    </programme>
   <programme start="20261128015800 +0300" stop="20261128024000 +0300" channel="history-il">
     <title>מותגי העל שבנו את אמריקה 3 - פרק 4</title>
     </programme>
@@ -25025,9 +25028,6 @@
   <programme start="20261202014900 +0300" stop="20261202025200 +0300" channel="history-il">
     <title>אהבותיה של ליא קניג</title>
     </programme>
-  <programme start="20261128010000 +0300" stop="20261128020000 +0300" channel="travel-channel-il">
-    <title>מפלצות ההרים 4 - פרק 7</title>
-    </programme>
   <programme start="20261128020000 +0300" stop="20261128030000 +0300" channel="travel-channel-il">
     <title>המוזיאון הרדוף - פרק 4</title>
     </programme>
@@ -25307,8 +25307,8 @@
   <programme start="20261202010000 +0300" stop="20261202020000 +0300" channel="travel-channel-il">
     <title>מפלצות ההרים 4 - פרק 9</title>
     </programme>
-  <programme start="20261128011300 +0300" stop="20261128015900 +0300" channel="yes-travel-channel-il">
-    <title>הרחק מהציוויליזציה 12, חדש! - פרק 1</title>
+  <programme start="20261202020000 +0300" stop="20261202030000 +0300" channel="travel-channel-il">
+    <title>חייזרים באלסקה - פרק 3</title>
     </programme>
   <programme start="20261128015900 +0300" stop="20261128030000 +0300" channel="yes-travel-channel-il">
     <title>טבע פראי עם סיימון ריב 2, חדש! - פרק 3</title>
@@ -26339,8 +26339,8 @@
   <programme start="20261202011400 +0300" stop="20261202020700 +0300" channel="one-doco-il-hd">
     <title>מאמינים: בוסטון ''רד סוקס''</title>
     </programme>
-  <programme start="20261128013100 +0300" stop="20261128015600 +0300" channel="vacation-channel-il-hd">
-    <title>חוויה יוונית - חוויה יוונית</title>
+  <programme start="20261202020700 +0300" stop="20261202032600 +0300" channel="one-doco-il-hd">
+    <title>דוקו 30 על 30 - בויה! דיוקן של שדר ספורט</title>
     </programme>
   <programme start="20261128015600 +0300" stop="20261128021800 +0300" channel="vacation-channel-il-hd">
     <title>מטיילים עם דר' כריס - 4. הבירה המטורפת ש</title>
@@ -26981,6 +26981,12 @@
   <programme start="20261202012700 +0300" stop="20261202015200 +0300" channel="vacation-channel-il-hd">
     <title>חוויה יוונית - פחד גבהים</title>
     </programme>
+  <programme start="20261202015200 +0300" stop="20261202021300 +0300" channel="vacation-channel-il-hd">
+    <title>מטיילים עם דר' כריס - 8. החוף הסודי של ת</title>
+    </programme>
+  <programme start="20261202021300 +0300" stop="20261202021700 +0300" channel="vacation-channel-il-hd">
+    <title>המקום להיות בו - מצרים</title>
+    </programme>
   <programme start="20261128013400 +0300" stop="20261128021800 +0300" channel="home-plus-il">
     <title>מנטור בריאן - שלושה בדירה אחת</title>
     </programme>
@@ -27416,8 +27422,8 @@
   <programme start="20261202011500 +0300" stop="20261202015800 +0300" channel="home-plus-il">
     <title>האחים תחת לחץ - יום אחד להחלטה</title>
     </programme>
-  <programme start="20261128014100 +0300" stop="20261128021000 +0300" channel="the-design-channel-il-hd">
-    <title>המדריך DIY - יצירה - חלק ג'</title>
+  <programme start="20261202015800 +0300" stop="20261202024100 +0300" channel="home-plus-il">
+    <title>מנטור בריאן - המייפל הולך ואוזל</title>
     </programme>
   <programme start="20261128021000 +0300" stop="20261128023800 +0300" channel="the-design-channel-il-hd">
     <title>המדריך DIY - יצירה - חלק ד'</title>
@@ -28016,6 +28022,9 @@
   <programme start="20261202015000 +0300" stop="20261202020300 +0300" channel="the-design-channel-il-hd">
     <title>כמו בבית: עם מושיק גלאמין - שלי גפני</title>
     </programme>
+  <programme start="20261202020300 +0300" stop="20261202024600 +0300" channel="the-design-channel-il-hd">
+    <title>נפטרים מהבלאגן 3 - ג'ו ושיין</title>
+    </programme>
   <programme start="20261128013000 +0300" stop="20261128021500 +0300" channel="tlc-il-hd">
     <title>דוקטור פימפל פופר 5 - פרק 9</title>
     </programme>
@@ -28324,9 +28333,6 @@
     </programme>
   <programme start="20261201013000 +0300" stop="20261201021500 +0300" channel="tlc-il-hd">
     <title>דוקטור פימפל פופר 5 - פרק 12</title>
-    </programme>
-  <programme start="20261128011500 +0300" stop="20261128015900 +0300" channel="game-show-il-hd">
-    <title>1 נגד 100 - עונה 4 - קיגלר וקופטש</title>
     </programme>
   <programme start="20261128015900 +0300" stop="20261128024300 +0300" channel="game-show-il-hd">
     <title>הקיוב - אוסטרליה - שתי אחיות</title>
@@ -28703,8 +28709,8 @@
   <programme start="20261202012400 +0300" stop="20261202020600 +0300" channel="game-show-il-hd">
     <title>הקיוב - ארה''ב - דברו אליי יפה</title>
     </programme>
-  <programme start="20261128013700 +0300" stop="20261128015800 +0300" channel="hot-real-il-hd">
-    <title>גולסטאר יוון - פרק 11</title>
+  <programme start="20261202020600 +0300" stop="20261202025800 +0300" channel="game-show-il-hd">
+    <title>המרדף 4 - פרק 5</title>
     </programme>
   <programme start="20261128015800 +0300" stop="20261128022100 +0300" channel="hot-real-il-hd">
     <title>גולסטאר יוון - פרק 12</title>
@@ -29249,6 +29255,9 @@
   <programme start="20261202014100 +0300" stop="20261202021300 +0300" channel="hot-real-il-hd">
     <title>חדש! גולסטאר פיליפינים - פרק 4</title>
     </programme>
+  <programme start="20261202021300 +0300" stop="20261202024200 +0300" channel="hot-real-il-hd">
+    <title>קוקה בע''מ, עונה 3 - 4. באנו חושך לגרש, חלק א' - פרק 4</title>
+    </programme>
   <programme start="20261128013700 +0300" stop="20261128023700 +0300" channel="love-channel-il-hd">
     <title>ווארט 3 - 1. פרק הבכורה</title>
     </programme>
@@ -29540,8 +29549,8 @@
   <programme start="20261202005600 +0300" stop="20261202020700 +0300" channel="love-channel-il-hd">
     <title>אהבה בחווה אוסטרליה עונה 16 - 7. בחירת ה</title>
     </programme>
-  <programme start="20261128005500 +0300" stop="20261128015200 +0300" channel="yes-reality-channel-il-hd">
-    <title>The Voice - פרק ההפתעות</title>
+  <programme start="20261202020700 +0300" stop="20261202032800 +0300" channel="love-channel-il-hd">
+    <title>הרווקה עונה 20 - 7. דייטים לעתיד</title>
     </programme>
   <programme start="20261128015200 +0300" stop="20261128024700 +0300" channel="yes-reality-channel-il-hd">
     <title>אי האהבה ארה''ב - עונה 7 - חיבורים חדשים</title>
@@ -29887,9 +29896,6 @@
     </programme>
   <programme start="20261202014900 +0300" stop="20261202024500 +0300" channel="yes-reality-channel-il-hd">
     <title>אי האהבה ארה''ב - עונה 7 - היחסים מתחממי</title>
-    </programme>
-  <programme start="20261128012800 +0300" stop="20261128015300 +0300" channel="good-life-il">
-    <title>יוקרה ליד האגם 5, חלק ד' - חדש! - פרק 4</title>
     </programme>
   <programme start="20261128015300 +0300" stop="20261128021900 +0300" channel="good-life-il">
     <title>יוקרה ליד האגם 2. חדש! - פרק 1</title>
@@ -30767,6 +30773,9 @@
   <programme start="20261202014400 +0300" stop="20261202020600 +0300" channel="e-il">
     <title>החיים המשוגעים של דניס ריצ'רדס - 7. ארוח</title>
     </programme>
+  <programme start="20261202020600 +0300" stop="20261202024800 +0300" channel="e-il">
+    <title>נשואות לרפואה 11 - 5. פיצוץ בחווה</title>
+    </programme>
   <programme start="20261128014300 +0300" stop="20261128023600 +0300" channel="the-food-channel-il">
     <title>אד וריו: מטורפים על פירות ים, חדש! - פרק</title>
     </programme>
@@ -31199,8 +31208,8 @@
   <programme start="20261202013400 +0300" stop="20261202015700 +0300" channel="the-food-channel-il">
     <title>טרי מהגינה עם סיימון טוהיי 5 - פרק 1</title>
     </programme>
-  <programme start="20261128000000 +0300" stop="20261128020000 +0300" channel="food-network-il">
-    <title>תחרות האפייה לילדים 12</title>
+  <programme start="20261202015700 +0300" stop="20261202022000 +0300" channel="the-food-channel-il">
+    <title>הפודית החסכנית 2, חדש! - פרק 4</title>
     </programme>
   <programme start="20261128020000 +0300" stop="20261128023000 +0300" channel="food-network-il">
     <title>חלוצה 19</title>
@@ -31574,8 +31583,8 @@
   <programme start="20261202010000 +0300" stop="20261202020000 +0300" channel="food-network-il">
     <title>לנצח את בובי פליי (תחרות חגיגית)</title>
     </programme>
-  <programme start="20261128013600 +0300" stop="20261128020600 +0300" channel="foody-il-hd">
-    <title>טיילור מלכוב</title>
+  <programme start="20261202020000 +0300" stop="20261202023000 +0300" channel="food-network-il">
+    <title>חלוצה 21</title>
     </programme>
   <programme start="20261128020600 +0300" stop="20261128023400 +0300" channel="foody-il-hd">
     <title>מתן חצרוני</title>
@@ -32122,9 +32131,6 @@
     </programme>
   <programme start="20261202014500 +0300" stop="20261202022200 +0300" channel="foody-il-hd">
     <title>טעמים של שבת</title>
-    </programme>
-  <programme start="20261128013200 +0300" stop="20261128021200 +0300" channel="health-il">
-    <title>חיים בריא עם פרופ' רפי קרסו 7 - פרק 18</title>
     </programme>
   <programme start="20261128021200 +0300" stop="20261128025100 +0300" channel="health-il">
     <title>בגרות באמהות: נערות בהיריון - פרק 8</title>
@@ -32758,9 +32764,6 @@
     </programme>
   <programme start="20261201221800 +0300" stop="20261202021800 +0300" channel="cinema-family-il-hd">
     <title>שידורינו יתחדשו בקרוב</title>
-    </programme>
-  <programme start="20261128012900 +0300" stop="20261128015200 +0300" channel="yes-disney-il-hd">
-    <title>הסודות של סאלפר ספרינגס ע.3 - פרק 22</title>
     </programme>
   <programme start="20261128015200 +0300" stop="20261128021500 +0300" channel="yes-disney-il-hd">
     <title>סידני במקסימום ע.3 - פרק 48</title>
@@ -33521,8 +33524,8 @@
   <programme start="20261202012900 +0300" stop="20261202015200 +0300" channel="yes-disney-il-hd">
     <title>הסודות של סאלפר ספרינגס ע.3 - פרק 26</title>
     </programme>
-  <programme start="20261128013400 +0300" stop="20261128015500 +0300" channel="disney-jr-il">
-    <title>גורים וחברים ע.3 - פרק 68</title>
+  <programme start="20261202015200 +0300" stop="20261202021500 +0300" channel="yes-disney-il-hd">
+    <title>סידני במקסימום ע.3 - פרק 53</title>
     </programme>
   <programme start="20261128015500 +0300" stop="20261128021700 +0300" channel="disney-jr-il">
     <title>כוח פי.ג'יי ע.3 - פרק 72</title>
@@ -34451,8 +34454,8 @@
   <programme start="20261202013400 +0300" stop="20261202015500 +0300" channel="disney-jr-il">
     <title>גורים וחברים ע.3 - פרק 72</title>
     </programme>
-  <programme start="20261128013800 +0300" stop="20261128020100 +0300" channel="yes-nickelodeon-il">
-    <title>בובספוג 11 - פרק 224</title>
+  <programme start="20261202015500 +0300" stop="20261202021700 +0300" channel="disney-jr-il">
+    <title>כוח פי.ג'יי ע.3 - פרק 75</title>
     </programme>
   <programme start="20261128020100 +0300" stop="20261128022300 +0300" channel="yes-nickelodeon-il">
     <title>בובספוג 12 - פרק 247</title>
@@ -35186,8 +35189,8 @@
   <programme start="20261202013100 +0300" stop="20261202015400 +0300" channel="yes-nickelodeon-il">
     <title>בובספוג 11 - פרק 228</title>
     </programme>
-  <programme start="20261128013200 +0300" stop="20261128015400 +0300" channel="nick-jr-il">
-    <title>מפרץ ההרפתקאות 8 - פרק 187</title>
+  <programme start="20261202015400 +0300" stop="20261202021600 +0300" channel="yes-nickelodeon-il">
+    <title>בובספוג 12 - פרק 251</title>
     </programme>
   <programme start="20261128015400 +0300" stop="20261128021600 +0300" channel="nick-jr-il">
     <title>מפרץ ההרפתקאות 8 - פרק 188</title>
@@ -36038,8 +36041,8 @@
   <programme start="20261202013200 +0300" stop="20261202015400 +0300" channel="nick-jr-il">
     <title>מפרץ ההרפתקאות 8 - פרק 191</title>
     </programme>
-  <programme start="20261128014100 +0300" stop="20261128020400 +0300" channel="teennick-il">
-    <title>בובספוג 9 - פרק 202</title>
+  <programme start="20261202015400 +0300" stop="20261202021600 +0300" channel="nick-jr-il">
+    <title>מפרץ ההרפתקאות 8 - פרק 192</title>
     </programme>
   <programme start="20261128020400 +0300" stop="20261128022600 +0300" channel="teennick-il">
     <title>בובספוג 8 - פרק 155</title>
@@ -36800,6 +36803,9 @@
   <programme start="20261202013600 +0300" stop="20261202015900 +0300" channel="teennick-il">
     <title>בובספוג 1 - פרק 2</title>
     </programme>
+  <programme start="20261202015900 +0300" stop="20261202022100 +0300" channel="teennick-il">
+    <title>בובספוג 8 - פרק 159</title>
+    </programme>
   <programme start="20261128010000 +0300" stop="20261128030000 +0300" channel="hop-childhood-il">
     <title>רדיו ללה</title>
     </programme>
@@ -36952,9 +36958,6 @@
     </programme>
   <programme start="20261202010000 +0300" stop="20261202030000 +0300" channel="hop-childhood-il">
     <title>רדיו ללה</title>
-    </programme>
-  <programme start="20261128015000 +0300" stop="20261128015500 +0300" channel="luli-il">
-    <title>סיפור - פרק 20</title>
     </programme>
   <programme start="20261128015500 +0300" stop="20261128022300 +0300" channel="luli-il">
     <title>הגן הקסום - פרק 29</title>
@@ -39449,17 +39452,8 @@
   <programme start="20261202014800 +0300" stop="20261202015400 +0300" channel="luli-il">
     <title>סיפור - פרק 7</title>
     </programme>
-  <programme start="20261128015000 +0300" stop="20261128015900 +0300" channel="baby-il">
-    <title>ירח - פרק 18</title>
-    </programme>
-  <programme start="20261128015900 +0300" stop="20261128020300 +0300" channel="baby-il">
-    <title>עצמו את העיניים - פרק 14</title>
-    </programme>
-  <programme start="20261128020300 +0300" stop="20261128020600 +0300" channel="baby-il">
-    <title>העולם המופלא - פרק 18</title>
-    </programme>
-  <programme start="20261128020600 +0300" stop="20261128020900 +0300" channel="baby-il">
-    <title>לילה טוב - פרק 4</title>
+  <programme start="20261202015400 +0300" stop="20261202022200 +0300" channel="luli-il">
+    <title>הגן הקסום - פרק 11</title>
     </programme>
   <programme start="20261128020900 +0300" stop="20261128021900 +0300" channel="baby-il">
     <title>אוקיינוס - פרק 9</title>
@@ -42731,8 +42725,17 @@
   <programme start="20261202014800 +0300" stop="20261202015600 +0300" channel="baby-il">
     <title>ירח - פרק 22</title>
     </programme>
-  <programme start="20261128013300 +0300" stop="20261128015500 +0300" channel="zoom-il">
-    <title>כאן גרים בכיף 2 - צ'אבי</title>
+  <programme start="20261202015600 +0300" stop="20261202020000 +0300" channel="baby-il">
+    <title>עצמו את העיניים - פרק 18</title>
+    </programme>
+  <programme start="20261202020000 +0300" stop="20261202020300 +0300" channel="baby-il">
+    <title>העולם המופלא - פרק 2</title>
+    </programme>
+  <programme start="20261202020300 +0300" stop="20261202020700 +0300" channel="baby-il">
+    <title>לילה טוב - פרק 8</title>
+    </programme>
+  <programme start="20261202020700 +0300" stop="20261202021700 +0300" channel="baby-il">
+    <title>אוקיינוס - פרק 13</title>
     </programme>
   <programme start="20261128015500 +0300" stop="20261128021800 +0300" channel="zoom-il">
     <title>כאן גרים בכיף 2 - בריאות</title>
@@ -43499,8 +43502,8 @@
   <programme start="20261202014500 +0300" stop="20261202020700 +0300" channel="zoom-il">
     <title>כאן גרים בכיף 3 - בית ריק</title>
     </programme>
-  <programme start="20261128015100 +0300" stop="20261128020300 +0300" channel="zoom-toon-il-hd">
-    <title>אחיות : עונה 3 - פרק 17</title>
+  <programme start="20261202020700 +0300" stop="20261202023000 +0300" channel="zoom-il">
+    <title>כאן גרים בכיף 3 - משדרגים</title>
     </programme>
   <programme start="20261128020300 +0300" stop="20261128021500 +0300" channel="zoom-toon-il-hd">
     <title>אחיות : עונה 3 - פרק 18</title>
@@ -44528,8 +44531,8 @@
   <programme start="20261202013900 +0300" stop="20261202020100 +0300" channel="zoom-toon-il-hd">
     <title>לגו נינג'גו 4 - לרגל כדי למצוא מרג</title>
     </programme>
-  <programme start="20261128014700 +0300" stop="20261128021000 +0300" channel="kan23-il">
-    <title>מלון הוטל 3 - 12. מי שלא קופץ צהוב</title>
+  <programme start="20261202020100 +0300" stop="20261202022300 +0300" channel="zoom-toon-il-hd">
+    <title>לגו נינג'גו 4 - מכושפים</title>
     </programme>
   <programme start="20261128021000 +0300" stop="20261128023400 +0300" channel="kan23-il">
     <title>הופה היי - הרפתקה בבתי זיקוק: חלק א'</title>
@@ -45317,8 +45320,8 @@
   <programme start="20261202013000 +0300" stop="20261202015500 +0300" channel="kan23-il">
     <title>הבאר - 3. מכונת זמן</title>
     </programme>
-  <programme start="20261128014900 +0300" stop="20261128020400 +0300" channel="junior-il">
-    <title>קוד X - פרק 9</title>
+  <programme start="20261202015500 +0300" stop="20261202022000 +0300" channel="kan23-il">
+    <title>חדש! כן הסגנית - 3. להציל את מלכה</title>
     </programme>
   <programme start="20261128020400 +0300" stop="20261128021900 +0300" channel="junior-il">
     <title>קוד X - פרק 10</title>
@@ -46258,6 +46261,12 @@
     </programme>
   <programme start="20261202013400 +0300" stop="20261202015600 +0300" channel="junior-il">
     <title>סטריט פוטבול 4 - פרק 7</title>
+    </programme>
+  <programme start="20261202015600 +0300" stop="20261202021400 +0300" channel="junior-il">
+    <title>קופיקו - עונה 2 - פרק 10</title>
+    </programme>
+  <programme start="20261202021400 +0300" stop="20261202023400 +0300" channel="junior-il">
+    <title>קופיקו - עונה 4 - פרק 20</title>
     </programme>
   <programme start="20261128013000 +0300" stop="20261128023000 +0300" channel="music-il-hd">
     <title>שבעים, שמונים, תשעים</title>
@@ -47246,8 +47255,8 @@
   <programme start="20261202001526 +0300" stop="20261202015225 +0300" channel="freetv-movies-family-il-hd">
     <title>מסייה ואפלר</title>
     </programme>
-  <programme start="20261128013059 +0300" stop="20261128015628 +0300" channel="freetv-movies-savri-il-hd">
-    <title>סברי מרנן 8 - המשפחה עוברת על החוק</title>
+  <programme start="20261202015225 +0300" stop="20261202032615 +0300" channel="freetv-movies-family-il-hd">
+    <title>יצאת נסיך 2</title>
     </programme>
   <programme start="20261128015628 +0300" stop="20261128022335 +0300" channel="freetv-movies-savri-il-hd">
     <title>סברי מרנן 8 - מי החפרפרת במשפחה?</title>
@@ -47972,8 +47981,8 @@
   <programme start="20261202013447 +0300" stop="20261202020014 +0300" channel="freetv-movies-savri-il-hd">
     <title>סברי מרנן 8 - הפרק עם ההוא</title>
     </programme>
-  <programme start="20261128014401 +0300" stop="20261128020705 +0300" channel="freetv-lifestyle-il-hd">
-    <title>חדשות הוולנס עם מירב מילר 4 - שיער שיבה: אשמת הילדים?</title>
+  <programme start="20261202020014 +0300" stop="20261202022550 +0300" channel="freetv-movies-savri-il-hd">
+    <title>סברי מרנן 8 - מלחמת ההורים הראשונה</title>
     </programme>
   <programme start="20261128020705 +0300" stop="20261128023039 +0300" channel="freetv-lifestyle-il-hd">
     <title>חופשה VIP 1 - מיכל אנסקי ולירון שמם</title>
@@ -48566,9 +48575,6 @@
   <programme start="20261202014345 +0300" stop="20261202021445 +0300" channel="freetv-lifestyle-il-hd">
     <title>הבתים היפים בישראל 9 - טל גולדשמיט פיש, אלון כהן</title>
     </programme>
-  <programme start="20261128010329 +0300" stop="20261128015337 +0300" channel="freetv-eretz-nehederet-il-hd">
-    <title>ארץ נהדרת - גיבורי ספרי הילדים</title>
-    </programme>
   <programme start="20261128015337 +0300" stop="20261128025213 +0300" channel="freetv-eretz-nehederet-il-hd">
     <title>ארץ נהדרת 22 - טקס חלוקת התעודות הממלכתי</title>
     </programme>
@@ -48943,9 +48949,6 @@
     </programme>
   <programme start="20261202013521 +0300" stop="20261202022059 +0300" channel="freetv-eretz-nehederet-il-hd">
     <title>ארץ נהדרת 22 - מהדורה מיוחדת מהבית הלבן</title>
-    </programme>
-  <programme start="20261128001637 +0300" stop="20261128015558 +0300" channel="freetv-movies-feel-good-il-hd">
-    <title>הבית הטוב</title>
     </programme>
   <programme start="20261128015558 +0300" stop="20261128034228 +0300" channel="freetv-movies-feel-good-il-hd">
     <title>יום הבוחר</title>
@@ -49391,8 +49394,8 @@
   <programme start="20261202004851 +0300" stop="20261202021211 +0300" channel="freetv-music-channel-il-hd">
     <title>כוכב נולד 9 - שלב הדו-קרב השני</title>
     </programme>
-  <programme start="20261128014458 +0300" stop="20261128021038 +0300" channel="freetv-series-comedy2-il-hd">
-    <title>שוטטות 1 - פרק 3</title>
+  <programme start="20261202021211 +0300" stop="20261202024209 +0300" channel="freetv-music-channel-il-hd">
+    <title>אביב או אייל 1 - קרן מור זמרת?</title>
     </programme>
   <programme start="20261128021038 +0300" stop="20261128023339 +0300" channel="freetv-series-comedy2-il-hd">
     <title>גבוה וגרינבאום 1 - השד הירוק</title>
@@ -49958,8 +49961,8 @@
   <programme start="20261202013651 +0300" stop="20261202020617 +0300" channel="freetv-series-comedy2-il-hd">
     <title>שוטטות 1 - פרק 7</title>
     </programme>
-  <programme start="20261128013900 +0300" stop="20261128021000 +0300" channel="hot-mind-il-hd">
-    <title>הדרך לדהרמה - פרק 9</title>
+  <programme start="20261202020617 +0300" stop="20261202023217 +0300" channel="freetv-series-comedy2-il-hd">
+    <title>גבוה וגרינבאום 1 - טמבל ליום אחד</title>
     </programme>
   <programme start="20261128021000 +0300" stop="20261128025700 +0300" channel="hot-mind-il-hd">
     <title>איך להגיע לגיל 100? - פרק 1</title>
@@ -50372,6 +50375,9 @@
   <programme start="20261202012500 +0300" stop="20261202015500 +0300" channel="hot-mind-il-hd">
     <title>MIND IT - פרק 18</title>
     </programme>
+  <programme start="20261202015500 +0300" stop="20261202022500 +0300" channel="hot-mind-il-hd">
+    <title>גוף נפש - פרק 6</title>
+    </programme>
   <programme start="20261128013129 +0300" stop="20261128021740 +0300" channel="nature-channel-il-hd">
     <title>עולם של כרישים - פרק 1</title>
     </programme>
@@ -50728,9 +50734,6 @@
     </programme>
   <programme start="20261202013521 +0300" stop="20261202022537 +0300" channel="nature-channel-il-hd">
     <title>מדע פראי - פרק 2</title>
-    </programme>
-  <programme start="20261128013000 +0300" stop="20261128015500 +0300" channel="humor-channel2-il-hd">
-    <title>שוטטות - פרק 5</title>
     </programme>
   <programme start="20261128015500 +0300" stop="20261128022000 +0300" channel="humor-channel2-il-hd">
     <title>פשע לא מאורגן - פרק 4</title>
@@ -51320,6 +51323,9 @@
   <programme start="20261202013200 +0300" stop="20261202015600 +0300" channel="humor-channel2-il-hd">
     <title>שוטטות - פרק 9</title>
     </programme>
+  <programme start="20261202015600 +0300" stop="20261202022000 +0300" channel="humor-channel2-il-hd">
+    <title>פשע לא מאורגן - פרק 8</title>
+    </programme>
   <programme start="20261128015000 +0300" stop="20261128021800 +0300" channel="beautyz-il-hd">
     <title>בעור הזרקורים - פרק 1</title>
     </programme>
@@ -51796,6 +51802,9 @@
     </programme>
   <programme start="20261202012600 +0300" stop="20261202015900 +0300" channel="beautyz-il-hd">
     <title>אסתטיקה בלי פילטרים</title>
+    </programme>
+  <programme start="20261202015900 +0300" stop="20261202022700 +0300" channel="beautyz-il-hd">
+    <title>ביוטי בלנדר</title>
     </programme>
   <programme start="20261128005400 +0300" stop="20261128033500 +0300" channel="hop-il-hd">
     <title>השידורים יתחדשו בשעה 5:00</title>
@@ -53006,9 +53015,6 @@
   <programme start="20261202005400 +0300" stop="20261202033500 +0300" channel="hop-il-hd">
     <title>השידורים יתחדשו בשעה 5:00</title>
     </programme>
-  <programme start="20261128012200 +0300" stop="20261128021200 +0300" channel="vamos-il-hd">
-    <title>סוד הגשר - רק 219 (ש.ח.)</title>
-    </programme>
   <programme start="20261128021200 +0300" stop="20261128030000 +0300" channel="vamos-il-hd">
     <title>סוד הגשר - פרק 220 (ש.ח.)</title>
     </programme>
@@ -53377,9 +53383,6 @@
     </programme>
   <programme start="20261202012700 +0300" stop="20261202021800 +0300" channel="vamos-il-hd">
     <title>עמק הפרא 2 - פרק 162 (ש.ח.)</title>
-    </programme>
-  <programme start="20261127230000 +0300" stop="20261128020000 +0300" channel="16-kanal-il-hd">
-    <title>שבת שלום</title>
     </programme>
   <programme start="20261128020000 +0300" stop="20261128050000 +0300" channel="16-kanal-il-hd">
     <title>שבת שלום</title>
