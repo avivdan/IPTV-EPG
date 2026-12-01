@@ -1,0 +1,36 @@
+# Channels that do not need a TV guide (one exact channel name per line)
+9 Канал HD
+Channel 24 HD
+Viva Love Story HD
+Viva Istanbul HD
+Viva Telenovelas HD
+Viva Vintage
+Turkish Dramas Plus HD
+Turkish Dramas 2 HD
+Turkish Dramas 3 HD
+Yam Tichoni HD
+Yam Tichoni+ HD
+Mediterranean Movie Channel 1 HD
+Mediterranean Movie Channel 2 HD
+Vamos HD
+Bollywood Indian Movies HD
+Bollywood Indian Classic Movies HD
+Indian Drama 1 HD
+Indian Drama 2 HD
+Vacation Channel HD
+HOT Mind HD
+Home Plus HD
+Design Channel HD
+TLC HD IL
+Love Channel HD
+Beautyz HD
+E! HD
+Food Channel HD
+Food Network HD IL
+Foody HD
+Healt HD
+Yes Movies KIDS HD
+HOP Childhood HD
+Music HD
+The Music Channel HD
+HOT Senior HD
