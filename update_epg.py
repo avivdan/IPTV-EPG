@@ -1,5 +1,6 @@
-"""Download the provider EPG (gz), keep only the channels in the playlist,
-keep 3 days back / 1 day forward, drop descriptions, write docs/epg.xml."""
+"""Download the provider EPG (gz), keep only the channels in the playlist
+(minus the ones listed in exclude.txt), keep 3 days back / 1 day forward,
+drop descriptions, write docs/epg.xml."""
 import gzip, os, re, sys, urllib.request, xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
 
@@ -20,8 +21,28 @@ def get(url):
     with urllib.request.urlopen(req, timeout=300) as r:
         return r.read()
 
+# channels the user does not need a guide for (exact channel names)
+exclude = set()
+if os.path.exists("exclude.txt"):
+    for line in open("exclude.txt", encoding="utf-8"):
+        line = line.strip()
+        if line and not line.startswith("#"):
+            exclude.add(line)
+
 playlist = get(PLAYLIST_URL).decode("utf-8", "replace")
-ids = set(re.findall(r'tvg-id="([^"]*)"', playlist))
+ids, skipped = set(), 0
+for line in playlist.splitlines():
+    if not line.startswith("#EXTINF"):
+        continue
+    m = re.search(r'tvg-id="([^"]*)"', line)
+    if not m:
+        continue
+    name = line.rsplit(",", 1)[-1].strip()
+    if name in exclude:
+        skipped += 1
+        continue
+    ids.add(m.group(1))
+print(f"excluded {skipped} channels listed in exclude.txt")
 if not ids:
     sys.exit("no tvg-id found in playlist")
 
